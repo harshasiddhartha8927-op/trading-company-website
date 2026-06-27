@@ -65,7 +65,7 @@ function Contact() {
             <h2>Contact details</h2>
             <div className="contact-row">
               <span>Company Name</span>
-              <strong>GreenHarvest Imports & Trading</strong>
+              <strong>Jayalakshmi Trading Company</strong>
             </div>
             <div className="contact-row">
               <span><Phone size={18} /> Phone Number</span>
@@ -73,7 +73,7 @@ function Contact() {
             </div>
             <div className="contact-row">
               <span><Mail size={18} /> Email</span>
-              <strong>sales@greenharvesttrading.com</strong>
+              <strong>sales@jayalakshmitrading.com</strong>
             </div>
             <div className="contact-row">
               <span><MapPin size={18} /> Address</span>

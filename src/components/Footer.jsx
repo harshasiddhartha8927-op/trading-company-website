@@ -6,7 +6,7 @@ function Footer() {
     <footer className="footer">
       <div className="container footer-grid">
         <div>
-          <h2>GreenHarvest Imports & Trading</h2>
+          <h2>Jayalakshmi Trading Company</h2>
           <p>
             Bulk edible oil and dal supply for local retail shops, grocery stores,
             supermarkets, and wholesale businesses.
@@ -26,7 +26,7 @@ function Footer() {
             <Phone size={16} /> +91 98765 43210
           </p>
           <p className="footer-contact">
-            <Mail size={16} /> sales@greenharvesttrading.com
+            <Mail size={16} /> sales@jayalakshmitrading.com
           </p>
           <p className="footer-contact">
             <MapPin size={16} /> Market Yard Road, Hyderabad, Telangana
@@ -37,7 +37,7 @@ function Footer() {
         </div>
       </div>
       <div className="footer-bottom">
-        <span>© 2026 GreenHarvest Imports & Trading. All rights reserved.</span>
+        <span>© 2026 Jayalakshmi Trading Company. All rights reserved.</span>
       </div>
     </footer>
   );

@@ -15,7 +15,7 @@ function About() {
           <p className="eyebrow">About us</p>
           <h1>Quality edible oil and pulses for local retail supply.</h1>
           <p>
-            GreenHarvest Imports & Trading is a food trading company focused on
+            Jayalakshmi Trading Company is a food trading company focused on
             importing quality edible oil and dal products in bulk and supplying
             them to retail shops, grocery stores, supermarkets, and wholesale
             businesses.

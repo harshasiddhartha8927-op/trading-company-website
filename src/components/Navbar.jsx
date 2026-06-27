@@ -18,13 +18,13 @@ function Navbar() {
   return (
     <header className="navbar">
       <div className="container nav-container">
-        <Link className="brand" to="/" onClick={closeMenu} aria-label="GreenHarvest home">
+        <Link className="brand" to="/" onClick={closeMenu} aria-label="Jayalakshmi Trading Company home">
           <span className="brand-mark">
             <ShoppingBasket size={22} strokeWidth={2.4} />
           </span>
           <span>
-            <strong>GreenHarvest</strong>
-            <small>Imports & Trading</small>
+            <strong>Jayalakshmi</strong>
+            <small>Trading Company</small>
           </span>
         </Link>
 

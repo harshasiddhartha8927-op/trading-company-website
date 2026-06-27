@@ -25,7 +25,7 @@ function Home() {
         <div className="container hero-grid">
           <div className="hero-copy reveal">
             <p className="eyebrow">Bulk food trading and local distribution</p>
-            <h1>GreenHarvest Imports & Trading</h1>
+            <h1>Jayalakshmi Trading Company</h1>
             <p className="hero-tagline">
               Quality edible oils and dal products supplied to retail stores,
               grocery shops, supermarkets, and wholesale buyers.
